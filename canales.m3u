@@ -600,6 +600,10 @@ http://45.190.187.183:8080/play/a1db
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"09c5e580f8254da4a05592c5635d6a84":"fff2e9ed3e62de99a58421f07ff7b27b"}
 https://nagracovoslive.lcdn.claro.net.co/Content/DASH_DASH_NAGRA/Live/Channel(TOONCAST)/manifest.mpd
+#EXTINF:0 tvg-id="TOONLA_BR.br" group-title="Infantil" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/tooncast-lam.png", Tooncast Brazil (Cierre 31/07/2027)
+#EXTVLCOPT:network-caching=100
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3758
 #EXTINF:0 group-title="Infantil" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/india/discovery-kids-in.png", Discovery Kids (India)
 #EXTVLCOPT:network-caching=1000
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
@@ -2116,6 +2120,15 @@ http://45.189.62.33:8002/play/a0cl
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"52358519f886446d82834a803b36f796":"58b6ac8e07d354b178255e03b9d0f819"}
 
+#EXTINF:0 tvg-id="" group-title="Documentales" tvg-logo="", Discovery World Brazil
+#EXTVLCOPT:network-caching=1000
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3991
+#EXTINF:0 tvg-id="" group-title="Documentales" tvg-logo="", Discovery Science Brazil
+#EXTVLCOPT:network-caching=1000
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3999
+#EXTINF:0 tvg-id="" group-title="Documentales" tvg-logo="", Discovery Theater Brazil
+#EXTVLCOPT:network-caching=1000
+http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3997
 #EXTINF:0 tvg-id="Discovery Channel.co" group-title="Documentales" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/discovery-channel-es.png", Discovery Channel (Colombia)
 #EXTVLCOPT:network-caching=1000
 http://181.78.84.78:8910/play/a00y
