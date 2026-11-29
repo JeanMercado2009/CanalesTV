@@ -1897,16 +1897,12 @@ http://72.90.150.217:8000/play/a075
 #EXTINF:0 tvg-id="Studio Universal.co" group-title="Películas y Series" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/world-latin-america/studio-universal-lam.png", Studio Universal Panregional
 #EXTVLCOPT:network-caching=1000
 http://190.0.247.38:8000/play/a017
-#EXTINF:0 group-title="Películas y Series" tvg-logo="", Universal México
+#EXTINF:0 tvg-id="Studio Universal.co" group-title="Películas y Series" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/world-latin-america/fx-lam.png", FX (Panregional MPD)
 #EXTVLCOPT:network-caching=1000
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"52358519f886446d82834a803b36f796":"58b6ac8e07d354b178255e03b9d0f819"}
-
-#EXTINF:0 group-title="Películas y Series" tvg-logo="", Multicinema México
-#EXTVLCOPT:network-caching=1000
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"0c39778fe8fb4f9f8574016b3d4ae2ed":"232b1f450f2e37f47fdd5b678a8a546d"}
-
+#KODIPROP:inputstream.adaptive.license_key={"e203288aaefe40ccb6ecca0cc615befc":"467097a2bd1c52c7d1aa37c6ded9aef2"}
+https://nagracovoslive.lcdn.claro.net.co/Content/DASH_DASH_NAGRA/Live/Channel(FX_HD)/manifest.mpd
 #EXTINF:0 tvg-id="Star Channel HD.cl" group-title="Películas y Series" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-latin-america/star-channel-lam.png", Star Channel (Panregional) HD
 #EXTVLCOPT:network-caching=1000
 http://179.1.110.145:9000/play/a07t/index.m3u8
