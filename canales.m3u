@@ -969,7 +969,7 @@ https://dish.akamaized.net/Content/DASH/Live/channel(6f29f4bb-a84c-6924-9782-a56
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=540b2a870d04b8b73d18788ad6519c2c:4badcf5feda55f3a727430d78f0ede84
 https://dish.akamaized.net/Content/DASH/Live/channel(cinemax)/variant.mpd
-#EXTINF:-1 tvg-id="mpre.mx" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/hd/876.png, MPHD
+#EXTINF:-1 tvg-id="mpre.mx" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/hd/876.png", Multipremier HD MX (GEO)
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=55122e37d92b6b4ab03c427cd4f471b9:0c2d5950edcafe9a2ea09098a155bdda
 https://dish.akamaized.net/Content/DASH/Live/channel(526dd1aa-3af4-bca0-f021-f48180f1974a)/variant.mpd
