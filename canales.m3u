@@ -1124,7 +1124,7 @@ http://srv.mypanel.life:8080/jju4420/NebeQ90Mp1/3758
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"601f58d4b7094d2baf78c85d1d9cb6c9":"609e0cc03198455fa36fd2cc3e7f940d"}
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Discoverykids2/default/main.mpd
-#EXTINF:0 tvg-id="DK_PAN.co" group-title="Infantil" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-kids-lam.png", DK Panregional MPD
+#EXTINF:0 tvg-id="DK_PAN.co" group-title="Infantil" tvg-logo="https://d2bbw0klo7nfd9.cloudfront.net/images/networks/discovery-kids-white-logo.svg", DK Panregional MPD
 #EXTVLCOPT:network-caching=1000
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1136,7 +1136,7 @@ https://covoslivechannels2dash.clarovideo.com/content/DASH_DASH_FK/Live/Channel(
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"003546e26f6249fba9f29b051803ab8b":"200c00fdc5af09bbafc85efae60e9c69"}
 https://nagracovoslive.lcdn.claro.net.co/Content/DASH_DASH_NAGRA/Live/Channel(DISCOVERY_KIDS_HD)/manifest.mpd
-#EXTINF:0 tvg-id="DK_PAN.co" group-title="Infantil" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/discovery-kids-lam.png", Discovery Kids (Panregional)
+#EXTINF:0 tvg-id="DK_PAN.co" group-title="Infantil" tvg-logo="https://d2bbw0klo7nfd9.cloudfront.net/images/networks/discovery-kids-white-logo.svg", Discovery Kids (Panregional)
 #EXTVLCOPT:network-caching=1000
 #EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1153,12 +1153,13 @@ https://nagracovoslive.lcdn.claro.net.co/Content/DASH_DASH_NAGRA/Live/Channel(DI
 #EXTVLCOPT:http-origin=https://www.izzigo.tv/
 https://hfc-tlx-live-atv-cdn.izzigo.tv/11/out/u/dash/DISCOVERY-KIDS-HD/default.mpd
 #EXTINF:-1 tvg-id="DK_MX.mx" tvg-logo="https://d2bbw0klo7nfd9.cloudfront.net/images/networks/discovery-kids-white-logo.svg" group-title="Infantil", Discovery Kids México
-#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
-#KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7cae93bd734b0a3456369213fd54bf98:53d8db9b3cbad9c6ca4ab190f0b409ff
-https://bpk.startvstream.com/bpk-tv/kids/cdn_bpk/index.mpd|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/148.0.0.0%20Safari/537.36&Referer=https%3A//edgelb.stargroup.com.mx/
+#KODIPROP:inputstream.adaptive.license_key={"7cae93bd734b0a3456369213fd54bf98":"53d8db9b3cbad9c6ca4ab190f0b409ff"}
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
+#EXTVLCOPT:http-referrer=https://edgelb.stargroup.com.mx/
+#EXTVLCOPT:http-origin=https://edgelb.stargroup.com.mx/
+https://bpk.startvstream.com/bpk-tv/kids/cdn_bpk/index.mpd
 #EXTINF:0 tvg-id="DK_PAN.co" group-title="Infantil" tvg-logo="https://d2bbw0klo7nfd9.cloudfront.net/images/networks/discovery-kids-white-logo.svg", Discovery Kids HD (Panregional)
 #EXTVLCOPT:network-caching=1000
 http://200.4.244.29:8000/play/a03e
