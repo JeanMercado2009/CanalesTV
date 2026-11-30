@@ -809,7 +809,7 @@ https://dish.akamaized.net/Content/DASH/Live/channel(sony)/variant.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f41eb0f3367804d8fc48dec22c2c7d68:42983f2821aba0d2d17afc373a3c3dab
 https://dish.akamaized.net/Content/DASH/Live/channel(a3series)/variant.mpd
-#EXTINF:-1 tvg-id="FX.mx" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/224.png" group-title="SERIES Y PELÍCULAS", FX MX (GEO)
+#EXTINF:-1 tvg-id="FX.mx" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/224.png", FX MX (GEO)
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ef5157845628b5f3f07a40d2c6e851bc:0f416467760f72e2269abfbab2e3c564
 https://dish.akamaized.net/Content/DASH/Live/channel(fx)/variant.mpd
@@ -837,11 +837,11 @@ https://dish.akamaized.net/Content/DASH/Live/channel(warner_channel)/variant.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fdee0f86736487e4d0137d46eb7dc0fb:1751603a6aca9ffb044a4b60efd68fd1
 https://dish.akamaized.net/Content/DASH/Live/channel(tntnovelashd)/variant.mpd
-#EXTINF:-1 tvg-id="AXN.mx" group-title="México" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/hd/722.png", AXNHD
+#EXTINF:-1 tvg-id="AXN.mx" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/hd/722.png", AXN HD MX (GEO)
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7a100e0455dec1d27ea68eac2444a057:518d58d1998e35f07ae8aa7a7716613a
 https://dish.akamaized.net/Content/DASH/Live/channel(axnhd)/variant.mpd
-#EXTINF:-1 tvg-id="SPACE.mx" group-title="México" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/hd/726.png", SPAHD
+#EXTINF:-1 tvg-id="SPACE.mx" group-title="México" tvg-logo="https://d58ohtx80p2sd.cloudfront.net/dish/grilla_gracenote/logos_canales/hd/726.png", SPAHD
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e6441ec9b4f7ddfbc4cac8801f4df9df:676229a75fdbc1a6b5f4a50c383490d9
 https://dish.akamaized.net/Content/DASH/Live/channel(space)/variant.mpd
@@ -1268,7 +1268,9 @@ https://mdstrm.com/live-stream-playlist/6972d06ca89c470e42e978bf.mpd
 #KODIPROP:inputstream.adaptive.stream_headers=origin=https://d2cse06nex8rlj.cloudfront.net
 #KODIPROP:inputstream.adaptive.stream_headers=referer=https://d2cse06nex8rlj.cloudfront.net
 #EXTINF:-1 tvg-logo="https://platform-static.cdn.mdstrm.com/player/logo/s-live-69690ca84be91a143f1c285d.png?c=20260627" group-title="Variedades",Negocios Ditu
-https://d2cse06nex8rlj.cloudfront.net/live-stream-dai/69690ca84be91a143f1c285d/f5e1887d2f744936a7661cafc60c0aa7/d97743de3620a865848fff7a9de14dda1bf2409d/session/1c7a52ff-2463-4115-b9c1-43e49867573d/manifest.mpd?aid=688aae6d61c87d6274c05065&dnt=true&access_token=YZX7ryei9ITWelxD9rFW8ZdnMpEFRgWNvvbIGwXNtWLCqurQeYDtONxoZK8Kap6DLuPzYbm2YJT&uid=9w9rU82a5UKoyigKWkoXQw6qL5qnxK9M&sid=Gtiyter0ydnfmNHIMcHduJ3rpZ39z5fa&pid=sJXxfdBk3lGk25jA7eNwN0JKJOiqkuYb&c=6a2186c877abe5e39e6d86e4&ref=ditu.caracoltv.com&ext_pb=0&es=d2cse06nex8rlj.cloudfront.net&proto=https&pz=us&xr=us-east-2&manifestfilter=video_height:480-1080
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"8b86a869da9d41c09716b48e7cc63daa":"31f6f32e72e654c3b9a2cc48a7814631"}
+https://d2cse06nex8rlj.cloudfront.net/live-stream-dai/69690ca84be91a143f1c285d/f5e1887d2f744936a7661cafc60c0aa7/d97743de3620a865848fff7a9de14dda1bf2409d/session/f1ea2144-341d-49a5-98ec-76827c06baed/manifest.mpd?aid=688aae6d61c87d6274c05065&dnt=true&dual_render=1&access_token=H4436Z6AH5VYDIjrrSbzuwbE6TcUiW709kflYI4jcSh1thGGtzhACoWOTNs2YP2Rzd8wnQKws3b&uid=sWUVC24AkkFissp4w9EEbPSonHKVX1fT&sid=wHDdaOP4pnMWfrbZ9YwL55HRCgslxicS&pid=h0PRNYu5Q5O1PmKffc7H5Bt8BE0AceI7&ref=ditu.caracoltv.com&ext_pb=0&es=d2cse06nex8rlj.cloudfront.net&proto=https&pz=us&xr=us-east-2&manifestfilter=video_height:480-1080
 #EXTINF:-1 tvg-id="TuVozEstereo.co" group-title="Variedades" tvg-logo="https://image-registry.avscaracoltv.com/logos/tuvozestereo-lg.png", Tu Voz Estéreo
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"2afc0da21ebb4e6f9a1574de811b1344":"59301dde60d92d0d074aa191eec3812b"}
@@ -1312,7 +1314,7 @@ https://247wlive.foxweather.com/stream/index.m3u8
 #EXTINF:0 tvg-id="TN.ar" group-title="Noticias" tvg-logo="https://raw.githubusercontent.com/JeanMercado2009/tv-logos/refs/heads/main/countries/argentina/TN_todo_noticias_logo.svg.png", TN HD (Argentina)
 #EXTVLCOPT:network-caching=1000
 https://latam-cache-sv2-cdn.latamlive.net/TN_ENC_LIVE/index.mpd
-#EXTINF:0 tvg-id=Zoom.co" group-title="Educación", Zoom TV
+#EXTINF:0 tvg-id="Zoom.co" group-title="Educación", Zoom TV
 #EXTVLCOPT:network-caching=1000
 http://181.118.150.27:8000/play/a02p
 #EXTINF:-1 group-title="Canales Claro", Claro Música HD
@@ -1571,7 +1573,7 @@ http://181.118.150.27:8000/play/a011
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"0843b67030934d8eba42bb0ee6eac7ac":"a943f55bcd776a8ef94b3149be86e652"}
 https://mdstrm.com/live-stream-playlist/69690ce31e6b2c0a4cf7b755.mpd
-#EXTINF:-1 tvg-id="BluRadio.co@SD" tvg-logo="https://image-registry.avscaracoltv.com/logos/blu-lg.png" group-title="Radio",Blu Radio (EN VIVO)
+#EXTINF:-0 group-title="Radio" tvg-id="BluRadio.co@SD" tvg-logo="https://image-registry.avscaracoltv.com/logos/blu-lg.png", Blu Radio (EN VIVO)
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 #EXTINF:0 tvg-id="Blu Radio" group-title="Radio" tvg-logo="https://image-registry.avscaracoltv.com/logos/blu-lg.png", BLU RADIO NACIONAL (Internet)
 #EXTVLCOPT:network-caching=1000
@@ -1584,14 +1586,14 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_BARRANQUIL
 https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_BUCARAMANGA_ADP.aac
 #EXTINF:0 group-title="Radio" tvg-logo="https://image-registry.avscaracoltv.com/logos/blu-lg.png", BLU CALI (Internet)
 #EXTVLCOPT:network-caching=1000
-https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_CALI_ADP.aac?dist= blu_web
+https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_CALI_ADP.aac?dist=blu_web
 #EXTINF:0 group-title="Radio" tvg-logo="https://image-registry.avscaracoltv.com/logos/blu-lg.png", BLU MEDELLÍN (Internet)
 #EXTVLCOPT:network-caching=1000
-https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_MEDELLIN_ADP.aac?dist= blu_web
-#EXTINF:-1 group-title="Televisión Abierta" tvg-logo="https://image-registry.avscaracoltv.com/logos/aotronivel-lg.png", A Otro Nivel
+https://playerservices.streamtheworld.com/api/livestream-redirect/BLU_MEDELLIN_ADP.aac?dist=blu_web
+#EXTINF:-1 group-title="Televisión Abierta" tvg-logo="https://platform-static.cdn.mdstrm.com/player/logo/s-live-6a3f4e8bba3d0e75edcdfc45.png?c=20261130", Yo Me Llamo
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"22687aa10ab34af3903ee14731555a40":"26cb1a9673b24d18197cbad748c2ff0d"}
-https://mdstrm.com/live-stream-playlist/69690cb8ff8e0631ea2047fb.mpd
+#KODIPROP:inputstream.adaptive.license_key={"c54206168e124ed2a501fcd04da42543":"1e19b2ed2d502a3faa70f330cd2787ac"}
+https://dmbgaz4xf6jyh.cloudfront.net/live-stream-dai/6a3f4e8bba3d0e75edcdfc45/c7c8a4b3e99b43379dccf37cf6dcabb0/d97743de3620a865848fff7a9de14dda1bf2409d/session/ecd27495-81c0-44f1-9714-82d7e6480663/manifest.mpd?aid=688aae6d61c87d6274c05065&dnt=true&dual_render=1&access_token=WBfkPTqkYmRDHoY6MCHaAru3DP2Hi64DDrtHHwja6RuctPlISSIIz2XYyx1FaO4DZxpWxrlpw4I&uid=sWUVC24AkkFissp4w9EEbPSonHKVX1fT&sid=wHDdaOP4pnMWfrbZ9YwL55HRCgslxicS&pid=5ZfhNAb5lSGRFTMjeS1oLcZUOGBQc9bg&ref=ditu.caracoltv.com&ext_pb=0&es=dmbgaz4xf6jyh.cloudfront.net&proto=https&pz=us&xr=us-east-2&manifestfilter=video_height:480-1080
 #EXTINF:-1 tvg-id="Caracol HD.co" group-title="Televisión Abierta" tvg-logo="https://image-registry.avscaracoltv.com/logos/caracoltv-lg.png", Caracol HD (DITU)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"9eedb5acbf32419fa7a249f88ba2e7ad":"2e90ead40f078eaa97149a23f22fc4d4"}
