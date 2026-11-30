@@ -26,8 +26,7 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:0 tvg-id="ENT Comedy" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-comedy.png", ENT Comedy
 #EXTVLCOPT:network-caching=1000
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
-#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiafanart_sincolor.xml.gz"    
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8  
 #EXTINF:-1 tvg-name="LA 1" group-title="España" ch-number="2" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/LA_1_176x122.png" catchup-type="default" catchup-days="7" catchup-source="https://cache01.zapitv.com/live/eds_c2/la1_4k/dash_live_ez/la1_4k.mpd?begin={utc}&end={utcend}",La 1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=47cc7264dc314b589e687be2e4d3be59:f61d992a078161b377909c8bf35c5910
