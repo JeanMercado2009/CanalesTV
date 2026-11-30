@@ -660,7 +660,6 @@ http://181.118.158.103:8000/play/a036
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d333085508c4d9475898b1c076729026:c7337129f025bed8399b54ff78b0d019
 https://bpk.startvstream.com/bpk-tv/cartoonito/cdn_bpk/index.mpd|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/148.0.0.0%20Safari/537.36&Referer=https%3A//edgelb.stargroup.com.mx/
-
 #EXTINF:0 group-title="Infantil" tvg-logo="http://media.gvp.telefonica.com/storagearea0/IMAGES/00/06/52/6523297_AC1C9C4372225AAB.png", Cartoon Network (Asia)
 #EXTVLCOPT:network-caching=1000
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1153,13 +1152,12 @@ https://nagracovoslive.lcdn.claro.net.co/Content/DASH_DASH_NAGRA/Live/Channel(DI
 #EXTVLCOPT:http-origin=https://www.izzigo.tv/
 https://hfc-tlx-live-atv-cdn.izzigo.tv/11/out/u/dash/DISCOVERY-KIDS-HD/default.mpd
 #EXTINF:-1 tvg-id="DK_MX.mx" tvg-logo="https://d2bbw0klo7nfd9.cloudfront.net/images/networks/discovery-kids-white-logo.svg" group-title="Infantil", Discovery Kids México
+#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
+#KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"7cae93bd734b0a3456369213fd54bf98":"53d8db9b3cbad9c6ca4ab190f0b409ff"}
-#EXTHTTP:{"user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
-#EXTVLCOPT:http-referrer=https://edgelb.stargroup.com.mx/
-#EXTVLCOPT:http-origin=https://edgelb.stargroup.com.mx/
-https://bpk.startvstream.com/bpk-tv/kids/cdn_bpk/index.mpd
+#KODIPROP:inputstream.adaptive.license_key=7cae93bd734b0a3456369213fd54bf98:53d8db9b3cbad9c6ca4ab190f0b409ff
+https://bpk.startvstream.com/bpk-tv/kids/cdn_bpk/index.mpd|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/148.0.0.0%20Safari/537.36&Referer=https%3A//edgelb.stargroup.com.mx/
 #EXTINF:0 tvg-id="DK_PAN.co" group-title="Infantil" tvg-logo="https://d2bbw0klo7nfd9.cloudfront.net/images/networks/discovery-kids-white-logo.svg", Discovery Kids HD (Panregional)
 #EXTVLCOPT:network-caching=1000
 http://200.4.244.29:8000/play/a03e
