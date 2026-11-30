@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://api.40mediagroup.com/xmltv/programacion/todos/xmltv.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/HBO_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/CTOOLA_EPG.xml,https://github.com/JeanMercado2009/epg-skydance-la/blob/main/TNT_SPORTS.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/TOONCAST_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/DKLA_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/CNLA_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/WARNERLA_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/nickelodeon/Nickelodeon_LA.xml,https://www.open-epg.com/files/bulgaria1.xml,https://www.open-epg.com/files/colombia1.xml,https://www.open-epg.com/files/colombia2.xml,https://www.open-epg.com/files/argentina1.xml,https://www.open-epg.com/files/argentina2.xml,https://www.open-epg.com/files/argentina3.xml,https://www.open-epg.com/files/argentina4.xml,https://www.open-epg.com/files/argentina5.xml,https://www.open-epg.com/files/argentina6.xml,https://www.open-epg.com/files/argentina7.xml,https://www.open-epg.com/files/mexico1.xml,https://www.open-epg.com/files/mexico2.xml,https://www.open-epg.com/files/venezuela1.xml,https://www.open-epg.com/files/unitedstates1.xml,https://www.open-epg.com/files/unitedstates2.xml,https://www.open-epg.com/files/unitedstates3.xml,https://www.open-epg.com/files/unitedstates4.xml,https://www.open-epg.com/files/unitedstates6.xml,https://www.open-epg.com/files/unitedstates7.xml,https://www.open-epg.com/files/unitedstates8.xml,https://www.open-epg.com/files/unitedstates9.xml,https://www.open-epg.com/files/unitedstates10.xml,https://www.open-epg.com/files/brazil1.xml,https://www.open-epg.com/files/brazil2.xml,https://www.open-epg.com/files/brazil3.xml,https://www.open-epg.com/files/brazil4.xml,https://www.open-epg.com/files/brazil5.xml,https://www.open-epg.com/files/chile1.xml,https://www.open-epg.com/files/chile2.xml,https://www.open-epg.com/files/spain1.xml,https://www.open-epg.com/files/spain2.xml,https://www.open-epg.com/files/spain3.xml,https://www.open-epg.com/files/italy1.xml,https://www.open-epg.com/files/peru1.xml,https://www.open-epg.com/files/canada5.xml,https://raw.githubusercontent.com/JeanMercado2009/rcnradio-epg/refs/heads/main/rcnradiobogota_epg.xml"
+#EXTM3U url-tvg="https://api.40mediagroup.com/xmltv/programacion/todos/xmltv.xml,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiafanart_sincolor.xml.gz,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/HBO_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/CTOOLA_EPG.xml,https://github.com/JeanMercado2009/epg-skydance-la/blob/main/TNT_SPORTS.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/TOONCAST_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/DKLA_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/CNLA_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/WARNERLA_EPG.xml,https://raw.githubusercontent.com/JeanMercado2009/epg-skydance-la/refs/heads/main/nickelodeon/Nickelodeon_LA.xml,https://www.open-epg.com/files/bulgaria1.xml,https://www.open-epg.com/files/colombia1.xml,https://www.open-epg.com/files/colombia2.xml,https://www.open-epg.com/files/argentina1.xml,https://www.open-epg.com/files/argentina2.xml,https://www.open-epg.com/files/argentina3.xml,https://www.open-epg.com/files/argentina4.xml,https://www.open-epg.com/files/argentina5.xml,https://www.open-epg.com/files/argentina6.xml,https://www.open-epg.com/files/argentina7.xml,https://www.open-epg.com/files/mexico1.xml,https://www.open-epg.com/files/mexico2.xml,https://www.open-epg.com/files/venezuela1.xml,https://www.open-epg.com/files/unitedstates1.xml,https://www.open-epg.com/files/unitedstates2.xml,https://www.open-epg.com/files/unitedstates3.xml,https://www.open-epg.com/files/unitedstates4.xml,https://www.open-epg.com/files/unitedstates6.xml,https://www.open-epg.com/files/unitedstates7.xml,https://www.open-epg.com/files/unitedstates8.xml,https://www.open-epg.com/files/unitedstates9.xml,https://www.open-epg.com/files/unitedstates10.xml,https://www.open-epg.com/files/brazil1.xml,https://www.open-epg.com/files/brazil2.xml,https://www.open-epg.com/files/brazil3.xml,https://www.open-epg.com/files/brazil4.xml,https://www.open-epg.com/files/brazil5.xml,https://www.open-epg.com/files/chile1.xml,https://www.open-epg.com/files/chile2.xml,https://www.open-epg.com/files/spain1.xml,https://www.open-epg.com/files/spain2.xml,https://www.open-epg.com/files/spain3.xml,https://www.open-epg.com/files/italy1.xml,https://www.open-epg.com/files/peru1.xml,https://www.open-epg.com/files/canada5.xml,https://raw.githubusercontent.com/JeanMercado2009/rcnradio-epg/refs/heads/main/rcnradiobogota_epg.xml"
 
 #EXTINF:0 tvg-id="ENT Channel" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-channel.png", ENT Channel
 #EXTVLCOPT:network-caching=1000
@@ -27,6 +27,521 @@ https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/mast
 #EXTINF:0 tvg-id="ENT Comedy" group-title="ENT Pack" tvg-logo="https://www.40mediagroup.com/images/channels/ent-comedy.png", ENT Comedy
 #EXTVLCOPT:network-caching=1000
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiafanart_sincolor.xml.gz"    
+#EXTINF:-1 tvg-name="LA 1" group-title="España" ch-number="2" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/LA_1_176x122.png" catchup-type="default" catchup-days="7" catchup-source="https://cache01.zapitv.com/live/eds_c2/la1_4k/dash_live_ez/la1_4k.mpd?begin={utc}&end={utcend}",La 1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=47cc7264dc314b589e687be2e4d3be59:f61d992a078161b377909c8bf35c5910
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache01.zapitv.com/live/eds_c2/la1_4k/dash_live_ez/la1_4k.mpd
+#EXTINF:-1 tvg-name="LA 2" group-title="España" ch-number="2" group-logo="https://cdn-icons-png.flaticon.com/512/683/683546.png" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/LA_2_176x122.png" catchup-type="default" catchup-days="7" catchup-source="https://cache01.zapitv.com/live/eds_c2/la_2/dash_live_ez/la_2.mpd?begin={utc}&end={utcend}",La 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5b04f8cab6ec450ca1192ca2ebe401dd:2cc27523867f8a70bf5f9a7bccdd08b7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache01.zapitv.com/live/eds_c2/la_2/dash_live_ez/la_2.mpd
+#EXTINF:-1 tvg-name="Antena 3" group-title="España" ch-number="3" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/ANTENA_3_176x122.png" catchup-type="default" catchup-days="7" catchup-source="https://cache01.zapitv.com/live/eds_c2/test/dash_live_ez/test.mpd?begin={utc}&end={utcend}",Antena 3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4b0df13e55ea4ea196c2da379ef34be5:336eacb3a4ec3c35dca11c848b1630ea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache01.zapitv.com/live/eds_c2/test/dash_live_ez/test.mpd
+#EXTINF:-1 tvg-name="Cuatro" group-title="España" ch-number="4" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/CUATRO_176x122.png" catchup-type="default" catchup-days="7" catchup-source="https://cache01.zapitv.com/live/eds_c2/cuatro/dash_live_ez/cuatro.mpd?begin={utc}&end={utcend}",Cuatro
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7d3e3f1b8198490ba7bfff0e123a619c:6c55ac488ea2ea16826d02a2838b8ba6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache01.zapitv.com/live/eds_c2/cuatro/dash_live_ez/cuatro.mpd
+#EXTINF:-1 tvg-name="Telecinco" group-title="España" ch-number="5" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/TELECINCO_176x122.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/telecinco/dash_live_ez/telecinco.mpd?begin={utc}&end={utcend}",Telecinco
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=25d236b2fd8a47a3b1e6eeca2e288a35:4d18515ab83ebde113fe16eb885b9a85
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/telecinco/dash_live_ez/telecinco.mpd
+#EXTINF:-1 tvg-name="La Sexta" group-title="España" ch-number="6" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/LA_SEXTA_176x122.png" catchup-type="default" catchup-days="7" catchup-source="https://cache01.zapitv.com/live/eds_c2/la_sexta/dash_live_ez/la_sexta.mpd?begin={utc}&end={utcend}",La Sexta
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b18078e2d24a43c2bef2acf0ecf92962:2fe3632c7074c7bbe49611ccc750a571
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache01.zapitv.com/live/eds_c2/la_sexta/dash_live_ez/la_sexta.mpd
+#EXTINF:-1 tvg-name="TCM" group-title="España" ch-number="30" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/TCM" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/tcm_moderno/dash_live_ez/tcm_moderno.mpd?begin={utc}&end={utcend}",TCM
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2825048b351f49e2a1ee1d3029582217:d3dad14160df201706ef2df5962806be
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/tcm_moderno/dash_live_ez/tcm_moderno.mpd
+#EXTINF:-1 tvg-name="Canal Hollywood" group-title="España" ch-number="31" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/HOLLYW" catchup-type="default" catchup-days="7" catchup-source="https://cache4.zapitv.com/live/eds_c2/hollywood_hd/dash_live_ez/hollywood_hd.mpd?begin={utc}&end={utcend}",Canal Hollywood
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a4774c7986534082915872011ee53254:02df9bdd2b14598cdc7a356e459948d9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache4.zapitv.com/live/eds_c2/hollywood_hd/dash_live_ez/hollywood_hd.mpd
+#EXTINF:-1 tvg-name="XTRM" ch-number="32" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/XTRM" group-title="España" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/xtrm_hd/dash_live_ez/xtrm_hd.mpd?begin={utc}&end={utcend}",XTRM
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cc0d8d9ee1b41e8b1cb1fa5fc7f904c:8155299e616ffecbda6cfcf462f845de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/xtrm_hd/dash_live_ez/xtrm_hd.mpd
+#EXTINF:-1 tvg-name="Sundance TV" ch-number="33" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/SUNDAN" group-title="España" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/sundance_hd/dash_live_ez/sundance_hd.mpd?begin={utc}&end={utcend}",Sundance TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8545f1728e7a4b159975317a9f7e9bbc:b2408458cb95419bd6413525c9952311
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/sundance_hd/dash_live_ez/sundance_hd.mpd
+#EXTINF:-1 tvg-name="Dark" ch-number="34" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/DARK" group-title="España",DARK
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=de5b378612314027afe31860c97e413e:7a94d3e1261a3f0556ce6726c5679a38
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/DARK_HD/dash_live_ez/DARK_HD.mpd
+#EXTINF:-1 tvg-id="Somos" ch-number="35" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/SOMOS" group-title="España" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/somos/dash_live_ez/somos.mpd?begin={utc}&end={utcend}",Somos
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f44521428b9743b4ac37634bc12a2dae:4b919abb68b4b8c0b60d1e5471ed3673
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/somos/dash_live_ez/somos.mpd
+#EXTINF:-1 tvg-name="Squirrel 2" group-title="España" ch-number="36" tvg-logo="https://ver.zapitv.com/images/repository/896/2283896-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://cache2.zapitv.com/live/eds_c2/paramount_channel/dash_live_ez/paramount_channel.mpd?begin={utc}&end={utcend}",Squirrel 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=52ee2c20542a45b5a51f68310a2f836c:ddf4b8d753396b21fe5dd4a362b33871
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache2.zapitv.com/live/eds_c2/paramount_channel/dash_live_ez/paramount_channel.mpd
+#EXTINF:-1 tvg-name="Be Mad" group-title="España" ch-number="37" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/BEMAD" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/bemad_hd/dash_live_ez/bemad_hd.mpd?begin={utc}&end={utcend}",Be Mad
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=101ae4e5db4f48b1ab2e3e7e51f2b879:fc243b64966d05458f20195bd1f892db
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/bemad_hd/dash_live_ez/bemad_hd.mpd
+#EXTINF:-1 tvg-name="STAR Channel" group-title="España" ch-number="38" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/FOXGE" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/STAR_CHANNEL/dash_live_ez/STAR_CHANNEL.mpd?begin={utc}&end={utcend}",STAR Channel
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aa7ab01b625c45ed87efb861145c06d1:0ef9017b4d625cce20877ee588a408b8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/STAR_CHANNEL/dash_live_ez/STAR_CHANNEL.mpd
+#EXTINF:-1 tvg-name="AXN" group-title="España" ch-number="39" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/AXN" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/axn/dash_live_ez/axn.mpd?begin={utc}&end={utcend}",AXN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4f79d996c3449fea0186c921d601115:99c794f08ce50ebe75eb7e57f397f8e3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/axn/dash_live_ez/axn.mpd
+#EXTINF:-1 tvg-name="Warner TV" group-title="España" ch-number="40" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/TNT" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/tnt/dash_live_ez/tnt.mpd?begin={utc}&end={utcend}",Warner TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=719b1a9aa5004db9af1ed19172410823:765adb29aef6255ea44533b3babbe2e3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/tnt/dash_live_ez/tnt.mpd
+#EXTINF:-1 tvg-name="Comedy Central" group-title="España" ch-number="41" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/PCM" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/comedy_central/dash_live_ez/comedy_central.mpd?begin={utc}&end={utcend}",Comedy Central
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4c494321b1cc4130a9434e045dd6ebb6:cd069d281de9589fb46915a6e77513f9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/comedy_central/dash_live_ez/comedy_central.mpd
+#EXTINF:-1 tvg-name="Calle 13" group-title="España" ch-number="42" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/CL13" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/calle_13/dash_live_ez/calle_13.mpd?begin={utc}&end={utcend}",Calle 13
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=29e88896154e4a7092acfcfdb4a0b094:8d306e5637e8bc48c105a3ad3f7e313d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/calle_13/dash_live_ez/calle_13.mpd
+#EXTINF:-1 tvg-name="SYFY" group-title="España" ch-number="44" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/SCI-FI" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/syfy/dash_live_ez/syfy.mpd?begin={utc}&end={utcend}",SYFY
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a753e0a4a5084b61ba93ae058c38b1ba:16257ff813b1dbeaf5573871f540ad70
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/syfy/dash_live_ez/syfy.mpd
+#EXTINF:-1 tvg-name="AMC" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/AMC" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/amc_hd/dash_live_ez/amc_hd.mpd?begin={utc}&end={utcend}" group-title="España" ch-number="45",AMC
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=135fc8757cb349dc89ffc7174ab2fd49:065008afac7cba180ac889a965fec7cc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/amc_hd/dash_live_ez/amc_hd.mpd
+#EXTINF:-1 tvg-name="AXN Movies" group-title="España" ch-number="46" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/SET" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/axn_white/dash_live_ez/axn_white.mpd?begin={utc}&end={utcend}",AXN Movies
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0cff80d5449a48e9a11865ef1532cecf:cd64df4904f900d2b513ecc7aa019b32
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/axn_white/dash_live_ez/axn_white.mpd
+#EXTINF:-1 tvg-name="TRECE" group-title="España" ch-number="47" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/13TV" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/TRECETV/dash_live_ez/TRECETV.mpd?begin={utc}&end={utcend}",TRECE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=72ca88134c2842b78aa171068b1c61f4:4afbe5207cde65872d005b1daedcc9b4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/TRECETV/dash_live_ez/TRECETV.mpd
+#EXTINF:-1 tvg-name="Energy" group-title="España" ch-number="48" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/ENERGY" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/energy/dash_live_ez/energy.mpd?begin={utc}&end={utcend}",Energy
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=16ec4efb8a104ab1988e7ac01641dd99:b85140691173bc5bd4221aae4e45ed79
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/energy/dash_live_ez/energy.mpd
+#EXTINF:-1 tvg-name="Factoría de Ficción" group-title="España" ch-number="49" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/FDFIC" catchup-type="default" catchup-days="7" catchup-source="https://cache4.zapitv.com/live/eds_c2/fdf/dash_live_ez/fdf.mpd?begin={utc}&end={utcend}",FDF
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c751ca45643b438ead85d9fabb3482e1:52097c7e31b2d69034720eab836c5668
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache4.zapitv.com/live/eds_c2/fdf/dash_live_ez/fdf.mpd
+#EXTINF:-1 tvg-name="Neox" group-title="España" ch-number="50" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/NEOX" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/neox/dash_live_ez/neox.mpd?begin={utc}&end={utcend}",Neox
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7bf41667beb443aba1438863de5c10e3:90c3b72a3567dae15b1a96186a9061c3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/neox/dash_live_ez/neox.mpd
+#EXTINF:-1 tvg-name="Atreseries" group-title="España" ch-number="51" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/ATRESS" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/atreseries_hd/dash_live_ez/atreseries_hd.mpd?begin={utc}&end={utcend}",Atreseries
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=76322e6a6b954d549c289429922c867a:5965dab8679d9e6531166fa2883c3fd6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/atreseries_hd/dash_live_ez/atreseries_hd.mpd
+#EXTINF:-1 tvg-id="BOM cine" tvg-logo="https://ver.zapitv.com/images/repository/084/84-LOGO-m.png" ch-number="28" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/bom/dash_live_ez/bom.mpd?begin={utc}&end={utcend}" group-title="España",BOM Cine
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=df5a3f34e3704054b227fde34f43af56:02b1a6bf383548305e3d9a3447696d62
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/bom/dash_live_ez/bom.mpd
+#EXTINF:-1 tvg-id="Squirrel TV" tvg-logo="https://i.ibb.co/j4q2gN1/squirrel.png" ch-number="28" group-title="España" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/squirrel/dash_live_ez/squirrel.mpd?begin={utc}&end={utcend}",Squirrel
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8b06ca47b6f3447798c815df781a3ff1:7acc299ec1ac502cc6b2467e11ac1d2a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/squirrel/dash_live_ez/squirrel.mpd
+#EXTINF:-1 tvg-name="Global Telenovelas" group-title="España" ch-number="176" tvg-logo="https://ver.zapitv.com/images/repository/988/523988-LOGO-m.png",Global Telenovelas
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f68680112c424fddb63703b303bf3bbe:23a36f3f5084d28adeeebd51e20fb574
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/de_telenovelas/dash_live_ez/de_telenovelas.mpd
+#EXTINF:-1 tvg-name="Tlnovelas" group-title="España" ch-number="52" tvg-logo="https://ver.zapitv.com/images/repository/651/521651-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/TELENOVELAS/dash_live_ez/TELENOVELAS.mpd?begin={utc}&end={utcend}",Tlenovelas
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=482fe425ec2641ffaaf85dd114242554:16502238fee5cc6230b1c96cc80539d5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/TELENOVELAS/dash_live_ez/TELENOVELAS.mpd
+#EXTINF:-1 tvg-name="Betis TV" group-title="España" ch-number="55" tvg-logo="https://ver.zapitv.com/images/repository/928/499928-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://streamer.zapitv.com/betis/index.mpd?begin={utc}&end={utcend}",Betis TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e590976052b44bbc9a6983750e20dd4a:df2d135222ba2db8177bfc0c3344ba7c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer.zapitv.com/betis/index.mpd
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION" group-title="España" ch-number="56" tvg-logo="https://ver.zapitv.com/images/repository/340/1902340-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd?begin={utc}&end={utcend}",LALIGA TV HYPERMOTION
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 2" group-title="España" ch-number="59" tvg-logo="https://ver.zapitv.com/images/repository/341/1902341-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd?begin={utc}&end={utcend}",LALIGA TV HYPERMOTION 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 3" group-title="España" ch-number="178" tvg-logo="https://ver.zapitv.com/images/repository/342/1902342-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/HYPERMOTION3/dash_live_ez/HYPERMOTION3.mpd?begin={utc}&end={utcend}",LALIGA TV HYPERMOTION 3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=504440a5e83f419c816d8c767c7f703b:59aff40e34ae89f4e3af4758f24a0d8c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/HYPERMOTION3/dash_live_ez/HYPERMOTION3.mpd
+#EXTINF:-1 tvg-name="Eurosport 1" group-title="España" ch-number="72" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/ESP" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/eurosport_1_hd/dash_live_ez/eurosport_1_hd.mpd?begin={utc}&end={utcend}",Eurosport 1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0f4751abc997473d9138d17b5944be04:a0aefedd2376a54b8b50f9b7c2d50ac7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/eurosport_1_hd/dash_live_ez/eurosport_1_hd.mpd
+#EXTINF:-1 tvg-name="Veo7" group-title="España" ch-number="74" tvg-logo="https://ver.zapitv.com/images/repository/763/2161763-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/veo_7/dash_live_ez/veo_7.mpd?begin={utc}&end={utcend}",VEO 7
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03deba5b19284df2b6e552c5a0824d8f:dffe92d78de04843a92b14116801da1d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/veo_7/dash_live_ez/veo_7.mpd
+#EXTINF:-1 tvg-name="Teledeporte" group-title="España" ch-number="75" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/TDEP" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/teledeporte_hd/dash_live_ez/teledeporte_hd.mpd?begin={utc}&end={utcend}",Teledeporte
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=44e5bf3f27004e2ba35263ad9277f2c1:96578d7c374ae808ff811c4f236d0ca9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/teledeporte_hd/dash_live_ez/teledeporte_hd.mpd
+#EXTINF:-1 tvg-name="Real Madrid TV" group-title="España" ch-number="76" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/REALM" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/real_madrid_tv_hd/dash_live_ez/real_madrid_tv_hd.mpd?begin={utc}&end={utcend}",Real Madrid TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d02d668629134c34a699bd2ee7c5c532:cc7186c30eeafffe02c26ffab0bf61e2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/real_madrid_tv_hd/dash_live_ez/real_madrid_tv_hd.mpd
+#EXTINF:-1 tvg-name="National Geographic" group-title="España" ch-number="82" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/NATGEO" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/nat_geographic_hd/dash_live_ez/nat_geographic_hd.mpd?begin={utc}&end={utcend}",National Geographic
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=489955dbc55c44ad93b69a07cb031e84:870f3b7c49e8660daf21fe7783d23074
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/nat_geographic_hd/dash_live_ez/nat_geographic_hd.mpd
+#EXTINF:-1 tvg-name="Nat Geo Wild" group-title="España" ch-number="83" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/NATGW" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/nat_geo_wild_hd/dash_live_ez/nat_geo_wild_hd.mpd?begin={utc}&end={utcend}",Nat Geo Wild
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=76f4714902e048e481eb4224d1cf0e66:ea1d9b76cf4425d20513f8d660ee69e4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/nat_geo_wild_hd/dash_live_ez/nat_geo_wild_hd.mpd
+#EXTINF:-1 tvg-id="Historia" tvg-logo="https://i.ibb.co/Ps2NTvF/historia.png" ch-number="84" group-title="España",Historia
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f1c3ba240a4f408182db1c034129f970:3a4a0aaf2688401165fb25e4f7b4ea13
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/historia_hd/dash_live_ez/historia_hd.mpd
+#EXTINF:-1 tvg-id="Iberalia" group-title="España" ch-number="84" tvg-logo="https://ver.zapitv.com/images/repository/050/50-LOGO-m.png",Iberalia
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5bf77b5631114d7faca05fcffc2f110d:459da3f93f2f74a0bbbc6c546ca9a208
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/iberalia/dash_live_ez/iberalia.mpd
+#EXTINF:-1 tvg-name="Discovery" group-title="España" ch-number="85" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/DCR" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/discovery_channel_hd/dash_live_ez/discovery_channel_hd.mpd?begin={utc}&end={utcend}",Discovery
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5a56c65424b4456e83a4042114b253b2:d95b534cede8798d0e521e19f0850681
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/discovery_channel_hd/dash_live_ez/discovery_channel_hd.mpd
+#EXTINF:-1 tvg-id="Odisea" tvg-logo="https://images.amcselekt.es/EqXj3CWkTa9Ens1sPrzQkKMbBdnc6bYbHKR2qvRE/340574b72fc619d3747789ead112e4ae_c-odisea.svg.png" ch-number="86" group-title="España" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/odisea_hd/dash_live_ez/odisea_hd.mpd?begin={utc}&end={utcend}",Odisea
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ecbe3d7d894d4c3dbef472d6a3d40bb3:21432a63b987d38909f3415b5696c0b1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/odisea_hd/dash_live_ez/odisea_hd.mpd
+#EXTINF:-1 tvg-id="AMC Break" tvg-logo="https://ver.zapitv.com/images/repository/518/2131518-LOGO-m.png" group-title="España" ch-number="87",AMC Break
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bf849c4337464c4682ec95f76b3af9fc:e2d1e53b9c63394e9db0090e2782a87f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/blaze/dash_live_ez/blaze.mpd
+#EXTINF:-1 tvg-name="DMAX" group-title="España" ch-number="89" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/DCRMAX" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/dmax/dash_live_ez/dmax.mpd?begin={utc}&end={utcend}",DMAX
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d2e2e464abaf44259abca6f7055fed52:2edcd9e9c03f400ca0058598d3a75a5b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/dmax/dash_live_ez/dmax.mpd
+#EXTINF:-1 tvg-id="AMC Crime" tvg-logo="https://ver.zapitv.com/images/repository/519/2131519-LOGO-m.png" group-title="España" ch-number="90",AMC Crime
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f71d55c4b0e4c57871180bd06ce832a:55faa0cb0117cb7060972dfd4f87d537
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/crimen/dash_live_ez/crimen.mpd
+#EXTINF:-1 tvg-id="Nautica TV" tvg-logo="https://ver.zapitv.com/images/repository/036/762036-LOGO-m.png" group-title="España",Nautica TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_key={20af48ad3e914b6a8b9534a181715ff2:29da3a16f02a33414b64af481b621ab7}
+https://streamer.zapitv.com/NAUTICA/index.mpd
+#EXTINF:-1 tvg-id="Canal Cocina" tvg-logo="https://images.amcselekt.es/EqXj3CWkTa9Ens1sPrzQkKMbBdnc6bYbHKR2qvRE/fda5608b46dea58755a37c9af00193b6_c-cocina-black.svg.png" ch-number="92" group-title="España" group-logo="https://cdn-icons-png.flaticon.com/512/6193/6193322.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/cocina_hd/dash_live_ez/cocina_hd.mpd?device_profile=DASH_TV_WIDEVINE?begin={utc}&end={utcend}",Canal Cocina
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b895f8398b3b44518d8621a398955f92:52de81ee55dffe8d0dd1a25d9ebf4460
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/cocina_hd/dash_live_ez/cocina_hd.mpd
+#EXTINF:-1 tvg-id="Decasa" tvg-logo="https://images.amcselekt.es/EqXj3CWkTa9Ens1sPrzQkKMbBdnc6bYbHKR2qvRE/91997942b1a123a5780616e03acfa3cb_DECASA-NUEVO-LOGO-CANALTUAMC.png" group-title="España" ch-number="93" catchup-type="default" catchup-days="7" catchup-source="https://cache2.zapitv.com/live/eds_c2/decasa_hd/dash_live_ez/decasa_hd.mpd?begin={utc}&end={utcend}",Decasa
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=20af48ad3e914b6a8b9534a181715ff2:29da3a16f02a33414b64af481b621ab7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache2.zapitv.com/live/eds_c2/decasa_hd/dash_live_ez/decasa_hd.mpd
+#EXTINF:-1 tvg-name="DKISS" group-title="España" ch-number="94" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/DKISS" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/dkiss_tv/dash_live_ez/dkiss_tv.mpd?begin={utc}&end={utcend}",DKISS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=29d6b10da4aa427f9999f18d7bab8a79:66a8e1e396c40c8a5ba51bbfe020902b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/dkiss_tv/dash_live_ez/dkiss_tv.mpd
+#EXTINF:-1 tvg-name="Divinity" group-title="España" ch-number="95" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/DIVINI" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/divinity/dash_live_ez/divinity.mpd?begin={utc}&end={utcend}",Divinity
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ff72f557517743659f9bc369078030d0:2b69480bd2fba3fbbcb61cc2f58d5ee6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/divinity/dash_live_ez/divinity.mpd
+#EXTINF:-1 tvg-name="Nova" group-title="España" ch-number="96" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/NOVA" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/nova/dash_live_ez/nova.mpd?begin={utc}&end={utcend}",Nova
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1d14804bdf314c65a03609e7c729978b:263766334096bb7afc0f3c5726e3d4b2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/nova/dash_live_ez/nova.mpd
+#EXTINF:-1 tvg-name="Mega" group-title="España" ch-number="97" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/MEGA" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/mega/dash_live_ez/mega.mpd?begin={utc}&end={utcend}",Mega
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a0d6ecbc39474c73a855faf57b021d5b:46184ee5a6d38e265f5f439f5cb386ed
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/mega/dash_live_ez/mega.mpd
+#EXTINF:-1 tvg-name="Ten" group-title="España" ch-number="98" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/TEN" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/ten/dash_live_ez/ten.mpd?begin={utc}&end={utcend}",Ten
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=82b1d8886e5b4656a77225fc76e0dad4:50d98d221d646a477510fd7a5c8fbb7a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/ten/dash_live_ez/ten.mpd
+#EXTINF:-1 tvg-id="VinTV" tvg-logo="https://pc.orangetv.orange.es/pc/api/rtv/v1/images/attachments_new/VIN_TV_176x122.png" group-title="España" ch-number="99" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/Vintv/dash_live_ez/Vintv.mpd?begin={utc}&end={utcend}",Vin TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8bcc80a3efd94ef7834fa249f90a59e2:e40e326f074ec1aba1b6828fb23e31d9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/Vintv/dash_live_ez/Vintv.mpd
+#EXTINF:-1 tvg-name="SELEKT" group-title="España" tvg-logo="http://ver.clictv.es/RTEFacade/images/attachments/SELEKT blanco.png",SELEKT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e590976052b44bbc9a6983750e20dd4a:df2d135222ba2db8177bfc0c3344ba7c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/AMCSELEKT/dash_live_ez/AMCSELEKT.mpd
+#EXTINF:-1 tvg-name="Baby TV" group-title="España" group-logo="https://cdn-icons-png.flaticon.com/512/3886/3886660.png" ch-number="110" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/BABY" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/BABYTV/dash_live_ez/BABYTV.mpd?begin={utc}&end={utcend}",Baby TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7556319f3ce54d51b955fa0887ee7388:d36a3893e796b5934d17fd866f133a82
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/BABYTV/dash_live_ez/BABYTV.mpd
+#EXTINF:-1 tvg-name="Disney Junior" group-title="España" ch-number="111" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/PLAYDC" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/DISNEYJR/dash_live_ez/DISNEYJR.mpd?begin={utc}&end={utcend}",Disney Junior
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=44875398e74743caabb7278f2b63433f:a1e2ad6d895feb2a609683324dd0b93c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/DISNEYJR/dash_live_ez/DISNEYJR.mpd
+#EXTINF:-1 tvg-name="NICK JR" group-title="España" ch-number="113" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/NICKJR" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/nick_jr/dash_live_ez/nick_jr.mpd?begin={utc}&end={utcend}",Nick Jr
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d331f8bb70784ea6b3166e5b7655c1a3:58108b8a53a2c830766dff642fc3e91e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/nick_jr/dash_live_ez/nick_jr.mpd
+#EXTINF:-1 tvg-name="Nickelodeon" group-title="España" ch-number="114" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/NICK" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/nickelodeon/dash_live_ez/nickelodeon.mpd?begin={utc}&end={utcend}",Nickelodeon
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d73d5d00d43e4eea94bcd58aacb2d94c:204bdbac57e666aa90491c535d8b7a20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/nickelodeon/dash_live_ez/nickelodeon.mpd
+#EXTINF:-1 tvg-name="Boing" group-title="España" ch-number="117" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/BOING" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/boing/dash_live_ez/boing.mpd?begin={utc}&end={utcend}",Boing
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d67836bb61bc468292412db53f3e193d:865826b7df4a6ce1493cde232531374e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/boing/dash_live_ez/boing.mpd
+#EXTINF:-1 tvg-name="Clan" group-title="España" ch-number="118" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/CLANTV" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/clan_tv_hd/dash_live_ez/clan_tv_hd.mpd?begin={utc}&end={utcend}",Clan TVE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5cd4447fd53b49f7a40b33a83bcbf58e:e6d02a31a2793fcea35065a5b908a60c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/clan_tv_hd/dash_live_ez/clan_tv_hd.mpd
+#EXTINF:-1 tvg-name="MTV España" group-title="España" ch-number="120" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/MTV" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/mtv_espana/dash_live_ez/mtv_espana.mpd?begin={utc}&end={utcend}",MTV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad26ea37ce8e4cd8899c85bccc295021:7893f2b2fcfd15e4f1a896fd1eeaa676
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/mtv_espana/dash_live_ez/mtv_espana.mpd
+#EXTINF:-1 tvg-name="24 Horas" group-title="España" group-logo="https://cdn-icons-png.flaticon.com/512/4213/4213265.png" ch-number="127" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/24H" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/24h_tve/dash_live_ez/24h_tve.mpd?begin={utc}&end={utcend}",24 Horas
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e5cc82e95b404a8287496cc16831eb8a:e06ac59ab359f26fc5dfb19b1c4c1677
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/24h_tve/dash_live_ez/24h_tve.mpd
+#EXTINF:-1 tvg-name="BBC World News Europe " group-title="España" ch-number="128" tvg-logo="https://agiletv-images.s3.eu-west-1.amazonaws.com/channelicons/BBC_News.png",BBC News
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5a56c65424b4456e83a4042114b253b2:d95b534cede8798d0e521e19f0850681
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer.zapitv.com/BBC_NEWS/index.mpd
+#EXTINF:-1 tvg-name="EWTN" tvg-logo="https://ver.zapitv.com/images/repository/396/45396-LOGO-m.png" group-title="España" group-logo="https://cdn-icons-png.freepik.com/256/7253/7253637.png" ch-number="149",EWTN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0f3805f9486842bc9f4637ea8160412a:3b9e695ce8cc7d5972eac12006e4ec81
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/ewtn/dash_live_ez/ewtn.mpd
+#EXTINF:-1 tvg-name="La 7 Murcia" group-title="España" group-logo="https://www.oemv.es/uploads/report/image_path/3527/small_ccaa.png" ch-number="143" tvg-logo="https://ver.zapitv.com/images/repository/096/96-LOGO-m.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/7rm_hd/dash_live_ez/7rm_hd.mpd?begin={utc}&end={utcend}",7RM
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=61306ce256ae4a6189949b1760748b00:6dbfd6dcc6c404b4fa9b52b77f7c63ee
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/7rm_hd/dash_live_ez/7rm_hd.mpd
+#EXTINF:-1 tvg-name="À Punt" group-title="España" ch-number="143" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/APUNT" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/a_punt_hd/dash_live_ez/a_punt_hd.mpd?begin={utc}&end={utcend}",À Punt
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1d5d2d73938d43668573a714215e6ac8:e60925a48ff320265d0c5973c30cf203
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/a_punt_hd/dash_live_ez/a_punt_hd.mpd
+#EXTINF:-1 tvg-name="Canal Sur" group-title="España" ch-number="143" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/CANSUR" catchup-type="default" catchup-days="7" catchup-source="https://cache01.zapitv.com/live/eds_c2/canal_sur_hd/dash_live_ez/canal_sur_hd.mpd?begin={utc}&end={utcend}",Canal Sur
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=25d236b2fd8a47a3b1e6eeca2e288a35:4d18515ab83ebde113fe16eb885b9a85
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache01.zapitv.com/live/eds_c2/canal_sur_hd/dash_live_ez/canal_sur_hd.mpd
+#EXTINF:-1 tvg-name="CMM TV" group-title="España" ch-number="143" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/CASMAN" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/cmt_hd/dash_live_ez/cmt_hd.mpd?begin={utc}&end={utcend}",CMM
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1c1416cdc64048359b2d4a2662c9440d:78d4a97beeceed5afa8d904441a9e03f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/cmt_hd/dash_live_ez/cmt_hd.mpd
+#EXTINF:-1 tvg-name="Canal Extremadura" group-title="España" ch-number="143" tvg-logo="http://www.movistarplus.es/recorte/m-NEONEGR/modmarcas/EXTRE.png" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/extremadura_tv/dash_live_ez/extremadura_tv.mpd?begin={utc}&end={utcend}",Canal Extremadura
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e6283f831f544a55b9682c940559b685:d846456a6d61d6cfec48f22929a54eb0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/extremadura_tv/dash_live_ez/extremadura_tv.mpd
+#EXTINF:-1 tvg-name="Telemadrid" group-title="España" ch-number="143" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/TELMAD" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/tele_madrid_hd/dash_live_ez/tele_madrid_hd.mpd?begin={utc}&end={utcend}",Telemadrid
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3aa8b884c7954857876b4e6553866e42:c386a65b3b7ef3cb17c49e4dd6aef066
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/tele_madrid_hd/dash_live_ez/tele_madrid_hd.mpd    
+#EXTINF:-1 tvg-name="La Otra" group-title="España" ch-number="144" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/OTRA",LaOtra
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9e72fced90d4c74b275840a503d7177:e590b8e81ec397d2deac9e3bce5918f5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/la_otra/dash_live_ez/la_otra.mpd
+#EXTINF:-1 tvg-name="TV3" group-title="España" ch-number="143" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/TV3CAT" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/tv3_hd/dash_live_ez/tv3_hd.mpd?begin={utc}&end={utcend}",TV3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0da6e721f05342e8808f69f1a695d425:438dded7848deef8586360b1deaf0a77
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/tv3_hd/dash_live_ez/tv3_hd.mpd
+#EXTINF:-1 tvg-name="TVG Europa" group-title="España" ch-number="152" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/TVG" catchup-type="default" catchup-days="7" catchup-source="https://cache06.zapitv.com/live/eds_c2/GALICIA/dash_live_ez/GALICIA.mpd?begin={utc}&end={utcend}",TVG Europa
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be7f1e60a24b43f3bef98ee5572686be:3375cbdcc38ae5f75322216a36792007
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/GALICIA/dash_live_ez/GALICIA.mpd
+#EXTINF:-1 tvg-name="Global Tendencias" tvg-logo="https://ver.zapitv.com/images/repository/987/523987-LOGO-m.png" group-title="España",Global Tendencias
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fb198b43efd14743aeb08c5c58cf43b6:f4296e078b261bd046ab48a5ed064fd3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/tendencias/dash_live_ez/tendencias.mpd
+#EXTINF:-1 tvg-name="De Película" tvg-logo="https://ver.zapitv.com/images/repository/649/521649-LOGO-m.png" group-title="España",De Película
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f2dae6ce91f84bafb52f7cf6594cb432:86956dd631e0c4c952d8463ecbbf9a9a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/DEPELICULAS/dash_live_ez/DEPELICULAS.mpd
+#EXTINF:-1 tvg-name="AMC Living" tvg-logo="https://ver.zapitv.com/images/repository/359/2302359-LOGO-m.png" group-title="España",AMC Living
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=31e9ce4f91e64dc0abc3b2363435bb43:d378b827a4ad707474a6b22b2a9d189c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/AMC_Living/dash_live_ez/AMC_Living.mpd
+#EXTINF:-1 tvg-name="REDBULL TV" tvg-logo="https://ver.zapitv.com/images/repository/696/1621696-LOGO-m.png" group-title="España",REDBULL TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ac8eb98f4c7f48c5b3fc9cf1041fc538:f134b4044fec0674654112dc7eeaff64
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/redbull/dash_live_ez/redbull.mpd
+#EXTINF:-1 tvg-name="Surf Channel" tvg-logo="https://ver.zapitv.com/images/repository/395/45395-LOGO-m.png" group-title="España",Surf Channel
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c71475de68524c9291453082538f92ee:6e16994e735c11a47e4f6045d39b9caf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/surf_channel/dash_live_ez/surf_channel.mpd
+#EXTINF:-1 tvg-name="Iberalia 100% Caza" tvg-logo="https://ver.zapitv.com/images/repository/051/51-LOGO-m.png" group-title="España",Iberalia 100% Caza
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5074c30651ee4ffc94652310ce05ebf5:b20b4544d29dc66075788edbf99f494e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/iberalia_caza/dash_live_ez/iberalia_caza.mpd
+#EXTINF:-1 tvg-name="Iberalia 100% Pesca" tvg-logo="https://ver.zapitv.com/images/repository/052/52-LOGO-m.png" group-title="España",Iberalia 100% Pesca
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a0e3f849a41f43a999d98c22e621ff69:cea756a7313bbac55fe0ed4114320f03
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/iberalia_pesca/dash_live_ez/iberalia_pesca.mpd
+#EXTINF:-1 tvg-name="El Toro TV" tvg-logo="https://ver.zapitv.com/images/repository/075/75-LOGO-m.png" group-title="España",El Toro TV
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2fc634337d0048939d4d3fbed8777540:5e49d4f13f57b69425784c801d442d5f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/intereconomia/dash_live_ez/intereconomia.mpd
+#EXTINF:-1 tvg-name="Squirrel dos" tvg-logo="https://ver.zapitv.com/images/repository/896/2283896-LOGO-m.png" group-title="España",Squirrel dos
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1bf2120b5054583b1fe4135ff8b2d47:ae1092277f19098b5cd3b9b39073d2f5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/squirrel_dos/dash_live_ez/squirrel_dos.mpd
+#EXTINF:-1 tvg-name="AMC Western" tvg-logo="https://ver.zapitv.com/images/repository/360/2302360-LOGO-m.png" group-title="España",AMC Western
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2d4ef42262ca42c28606d27171bf42e7:e29d93f556b8948fb58a47e374f3eaa3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/AMC_WESTERN/dash_live_ez/AMC_WESTERN.mpd
+#EXTINF:-1 tvg-name="Torole" tvg-logo="https://ver.zapitv.com/images/repository/977/1026977-LOGO-m.png" group-title="España",Torole
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4dd68b9b8294d66a7f46af268061e9d:e5bfa82e80fbe77254c9be6c6e01a2bf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/torole/dash_live_ez/torole.mpd
+#EXTINF:-1 tvg-name="Primera Federación" tvg-logo="https://ver.zapitv.com/images/repository/991/2191991-LOGO-m.png" group-title="España",Primera Federación
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59b68365e8fb4bdb94d06fef173561f9:45e68f129eb34911cbd1730aaf10cdcc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/Primera_RFEF/dash_live_ez/Primera_RFEF.mpd
+#EXTINF:-1 tvg-name="MEZZO" tvg-logo="https://ver.zapitv.com/images/repository/338/1902338-LOGO-m.png" group-title="España",MEZZO
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=61f85061a545402fbc840106f4fcc366:e79f98e8227573013b44dd373ebfcf8c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://cache06.zapitv.com/live/eds_c2/Mezzo/dash_live_ez/Mezzo.mpd
+#EXTINF:-1 tvg-name="CNBC Europe" group-title="España" ch-number="136" tvg-logo="http://estatico.emisiondof6.com/recorte/m-NEONEGR/modmarcas/NBC",CNBC
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5a56c65424b4456e83a4042114b253b2:d95b534cede8798d0e521e19f0850681
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer.zapitv.com/CNBC/index.mpd
+#EXTINF:-1 tvg-name="Das Erste" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Das_Erste_2014.svg/1920px-Das_Erste_2014.svg.png" group-title="España",Das Erste
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/DAS_ERSTE/index.mpd
+#EXTINF:-1 tvg-name="ZDF" tvg-logo="https://ver.zapitv.com/images/repository/133/748133-LOGO-m.png" group-title="España",ZDF
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/ZDF/index.mpd
+#EXTINF:-1 tvg-name="DF1" tvg-logo="https://ver.zapitv.com/images/repository/453/1767453-LOGO-m.png" group-title="España",DF1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/DF1/index.mpd
+#EXTINF:-1 tvg-name="SAT.1" tvg-logo="https://ver.zapitv.com/images/repository/132/748132-LOGO-m.png" group-title="España",SAT.1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/SAT1/index.mpd
+#EXTINF:-1 tvg-name="TVR Internacional" tvg-logo="https://ver.zapitv.com/images/repository/131/748131-LOGO-m.png" group-title="España",TVR Internacional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/TV_RUMANIA/index.mpd
+#EXTINF:-1 tvg-name="Bloomberg" tvg-logo="https://ver.zapitv.com/images/repository/703/748703-LOGO-m.png" group-title="España",Bloomberg
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/BLOOMBERG/index.mpd
+#EXTINF:-1 tvg-name="Rai 1" tvg-logo="https://ver.zapitv.com/images/repository/128/748128-LOGO-m.png" group-title="España",Rai 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/RAI1/index.mpd
+#EXTINF:-1 tvg-name="TV5Monde" tvg-logo="https://ver.zapitv.com/images/repository/127/748127-LOGO-m.png" group-title="España",TV5Monde
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/TV5MONDE/index.mpd
+#EXTINF:-1 tvg-name="RTP Internacional" tvg-logo="https://ver.zapitv.com/images/repository/126/748126-LOGO-m.png" group-title="España",RTP Internacional
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/RTP_INT/index.mpd
+#EXTINF:-1 tvg-name="Al Jazeera" tvg-logo="https://ver.zapitv.com/images/repository/125/748125-LOGO-m.png" group-title="España",Al Jazeera
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/AL_JAZEERA/index.mpd
+#EXTINF:-1 tvg-name="Al Aoula Inter" tvg-logo="https://ver.zapitv.com/images/repository/124/748124-LOGO-m.png" group-title="España",Al Aoula Inter
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/AL_AOULA_INTER/index.mpd
+#EXTINF:-1 tvg-name="Canal Parlamento" tvg-logo="https://ver.zapitv.com/images/repository/123/748123-LOGO-m.png" group-title="España",Canal Parlamento
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/PARLAMENTO/index.mpd
+#EXTINF:-1 tvg-name="CNN International" tvg-logo="https://ver.zapitv.com/images/repository/121/748121-LOGO-m.png" group-title="España",CNN International
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/CNN_INTER/index.mpd
+#EXTINF:-1 tvg-name="Sky News" tvg-logo="https://ver.zapitv.com/images/repository/120/748120-LOGO-m.png" group-title="España",Sky News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/SKY_NEWS_INTL/index.mpd
+#EXTINF:-1 tvg-name="BBC News" tvg-logo="https://ver.zapitv.com/images/repository/119/748119-LOGO-m.png" group-title="España",BBC News
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/BBC_NEWS/index.mpd
+#EXTINF:-1 tvg-name="RCN Nuestra Tele" tvg-logo="https://ver.zapitv.com/images/repository/063/581063-LOGO-m.png" group-title="España",RCN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/RCN_test3/index.mpd
+#EXTINF:-1 tvg-name="TVP Polonia" tvg-logo="https://ver.zapitv.com/images/repository/776/749776-LOGO-m.png" group-title="España",TVP Polonia
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/TVPOLONIA/index.mpd
+#EXTINF:-1 tvg-name="CNBC" tvg-logo="https://ver.zapitv.com/images/repository/777/749777-LOGO-m.png" group-title="España",CNBC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+https://streamer2.zapitv.com/CNBC/index.mpd
+#EXTINF:-1 tvg-name="Record TV" tvg-logo="https://ver.zapitv.com/images/repository/778/749778-LOGO-m.png" group-title="España",Record TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+https://streamer.zapitv.com/TVRECORDS/index.mpd
 #EXTINF:0 tvg-id="" group-title="Argentina" tvg-logo="", Canal 13 de San Luis (Argentina)
 #EXTVLCOPT:network-caching=1000
 https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8
